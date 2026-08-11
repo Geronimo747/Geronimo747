@@ -6,7 +6,9 @@ Skilled in data visualization, analytics, programing and Desktop support.
 
 ##🔧 Tools & Technologies
 
-<img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/cc86c902-8446-4cdf-bd59-53ac36790ed7" /> <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/ba2ef769-bd4b-48de-87ea-cc38e4c400df" /> <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/73a48c3c-dbad-45cb-8a6d-66ac3c982836" /> <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/dc1f3dc0-4ee1-4d56-9d22-5645953e697e" />
+<img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/cc86c902-8446-4cdf-bd59-53ac36790ed7" /> <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/ba2ef769-bd4b-48de-87ea-cc38e4c400df" /> <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/73a48c3c-dbad-45cb-8a6d-66ac3c982836" /> <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/dc1f3dc0-4ee1-4d56-9d22-5645953e697e" /> <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/2276ea70-b25b-405c-a009-f758ab6e55ba" /> <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/84ba5c95-017d-4eba-a620-b26bc86421fe" />
+
+
 
 
 ## Skills Repository
