@@ -1,4 +1,6 @@
-# Geronimo Riedener👋
+# Hi, I'm Geronimo Riedener👋
+
+
 
 ## Skills Repository
 
