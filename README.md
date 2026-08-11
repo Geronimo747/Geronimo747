@@ -20,7 +20,7 @@ Working with Azure services for cloud-based data storage and analytics solutions
 🐍 [Python Project](https://github.com/Geronimo747/Python-Project)
 Using Python (Pandas, NumPy, Matplotlib) for data cleaning, analysis, and automation.
 
-[Panda Python Project](https://github.com/Geronimo747/Panda-Python-Project/blob/main/README.md)
+🐼 [Panda Python Project](https://github.com/Geronimo747/Panda-Python-Project/blob/main/README.md)
 Using Pandas Libary looking at DataFrame fundamentals, data cleaning, missing value handling, exploratory data analysis (EDA), data visualization, and outlier detection using real-world datasets.
 <!--
 **Geronimo747/Geronimo747** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
