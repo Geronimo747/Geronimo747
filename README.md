@@ -1,7 +1,7 @@
 # Hi, I'm Geronimo Riedener👋
 
 
-I'm Computer Scienctist with passion for turning data into actionable insights
+I'm Computer Scientist  with passion for turning data into actionable insights
 Skilled in data visualization, analytics, programing and Desktop support.
 
 
