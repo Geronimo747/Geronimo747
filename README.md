@@ -1,6 +1,6 @@
 # Geronimo Riedener👋
 
-##Skills Repository
+## Skills Repository
 
 📗 [Execl Project](https://github.com/Geronimo747/Excel-Project-Repo)
 Advanced data analysis using formulas, pivot tables, Power Query, and dashboards to transform raw data into meaningful insights.
