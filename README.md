@@ -29,17 +29,24 @@ Using Python (Pandas, NumPy, Matplotlib) for data cleaning, analysis, and automa
 🐼 [Panda Python Project](https://github.com/Geronimo747/Panda-Python-Project/blob/main/README.md)
 
 Using Pandas Libary looking at DataFrame fundamentals, data cleaning, missing value handling, exploratory data analysis (EDA), data visualization, and outlier detection using real-world datasets.
-<!--
-**Geronimo747/Geronimo747** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi, I'm **Geronimo Riedener**.
+
+I am an aspiring **Computer Wizard** with a passion for turning data into meaningful insights. I am currently building my skills across the data analytics stack, including **Excel, SQL, Python, Pandas, Tableau, Power BI, and Microsoft Azure**.
+
+This GitHub profile showcases my learning journey through hands-on projects covering data cleaning, transformation, visualization, dashboard development, exploratory data analysis (EDA), and cloud data fundamentals. My goal is to continue developing practical analytics skills and create data-driven solutions that support informed decision-making.
+
+### 🛠️ Technical Skills
+- 📊 Excel (Formulas, Pivot Tables, Power Query, Dashboards)
+- 🗄️ SQL & MySQL
+- 🐍 Python
+- 🐼 Pandas
+- 📈 Power BI
+- 📊 Tableau
+- ☁️ Microsoft Azure Fundamentals
+- 📉 Data Visualization
+- 🔍 Exploratory Data Analysis (EDA)
+- 🧹 Data Cleaning & Transformation
+
