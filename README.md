@@ -1,3 +1,5 @@
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/741fa34b-b070-4378-a45e-7403100c41df" />
+
 # Hi, I'm Geronimo Riedener👋
 
 
