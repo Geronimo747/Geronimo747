@@ -15,7 +15,7 @@ Skilled in data visualization, analytics, programing and Desktop support.
 
 
 
-## Skills Repository
+## Project Repository
 
 📗 [Execl Project](https://github.com/Geronimo747/Excel-Project-Repo)
 
